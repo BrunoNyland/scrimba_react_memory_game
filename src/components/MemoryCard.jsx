@@ -9,7 +9,7 @@ export default function MemoryCard({ handleClick, data }) {
         <li key={index} className="card-item">
             <button
                 className="btn btn--emoji"
-                onClick={handleClick}
+                onClick={() => handleClick(emoji.name, index)}
             >
                 {getEmojiFromUnicode(emoji.unicode[0])}
             </button>
